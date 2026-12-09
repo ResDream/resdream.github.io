@@ -39,7 +39,7 @@ window.academicProfile = {
   },
   internshipBio: {
     zh: "我目前在小红书 AllSpark 点点团队实习，参与点点 AI 助手的后训练。此前，我在字节跳动剪映团队从事 Coding Agent 训练，并在美团 LongCat Interaction 团队参与客服基础模型训练。",
-    en: "I am currently interning with Xiaohongshu’s AllSpark Diandian team, where I contribute to post-training for the Diandian AI assistant. Previously, I worked on training coding agents with ByteDance’s Jianying team and helped train a foundation model for customer service with Meituan’s LongCat Interaction team.",
+    en: "I am currently interning with Xiaohongshu’s AllSpark Diandian team, where I contribute to post-training for the Diandian AI assistant. Previously, I worked on training coding agents with ByteDance’s CapCut team and helped train a foundation model for customer service with Meituan’s LongCat Interaction team.",
   },
   interests: [
     { title: { zh: "智能体强化学习", en: "Agentic Reinforcement Learning" } },
@@ -96,7 +96,7 @@ window.academicProfile = {
       },
     },
     {
-      title: { zh: "字节跳动 · 剪映", en: "ByteDance · Jianying" },
+      title: { zh: "字节跳动 · 剪映", en: "ByteDance · CapCut" },
       dates: "2026.03 – 2026.07",
       logo: { src: "./assets/logos/bytedance.png", alt: "", width: 3.4 },
       description: {
@@ -129,7 +129,7 @@ window.academicProfile = {
   publications: [
     {
       title: "Turning Failures into Value: Negative Experience Replay for RLVR via Confidence Gating and Boundary Failure Sampling",
-      authors: "Jialiang Guo, Fucheng Xiong, Xu He, Haodong Zhao, Xingyang li, Ke Zeng, Xunliang Cai",
+      authors: ["Jialiang Guo", "Fucheng Xiong", "Xu He", "Haodong Zhao", "Xingyang li", "Ke Zeng", "Xunliang Cai"],
       venue: "ACL 2026",
       paper: "https://aclanthology.org/2026.acl-long.1682/",
       description: {
@@ -157,7 +157,7 @@ window.academicProfile = {
     },
     {
       title: "ADKV: A Low-Overhead Adaptive Delta Quantization for KV Cache in LLM Inference",
-      authors: "Honghao Jia, Zhenxing Li, Jialiang Guo, Jiacheng Gan",
+      authors: ["Honghao Jia", "Zhenxing Li", "Jialiang Guo", "Jiacheng Gan"],
       venue: "NeurIPS 2026",
       paper: "https://neurips.cc/virtual/2026/poster/150885",
       description: {
@@ -167,7 +167,7 @@ window.academicProfile = {
     },
     {
       title: "CausalForge: Dynamic Graph-Text Reasoning with Role-Based MCTS for LLMs",
-      authors: "Jialiang Guo, Ruifang He, Chang Liu, Bo Wang",
+      authors: ["Jialiang Guo", "Ruifang He", "Chang Liu", "Bo Wang"],
       description: {
         zh: "结合动态图文推理与角色化蒙特卡洛树搜索，以改善多步因果推理。",
         en: "Combines dynamic graph-text reasoning with role-based Monte Carlo tree search for multi-step causal reasoning.",

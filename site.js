@@ -413,12 +413,21 @@ function renderWorkBody(item) {
   block.append(titleRow);
 
   const authors = Array.isArray(item.authors) ? item.authors : [{ name: item.authors }];
+  const profileNames = [profile.name, profile.name?.en, profile.name?.zh];
   const byline = element("span", "paper-authors");
-  for (const author of authors) {
+  for (const entry of authors) {
+    const author = typeof entry === "string" ? { name: entry } : entry;
     const name = localized(author.name);
     if (!name) continue;
     if (byline.hasChildNodes()) byline.append(", ");
-    byline.append(author.url ? link(name, author.url) : name);
+    const label = author.url ? link(name, author.url) : name;
+    if (profileNames.includes(name)) {
+      const highlight = element("strong");
+      highlight.append(label);
+      byline.append(highlight);
+    } else {
+      byline.append(label);
+    }
     if (author.equalContribution) {
       const mark = element("sup", "", "†");
       mark.title = copy.equalContribution;
