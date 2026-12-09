@@ -163,10 +163,6 @@
   text-align: center;
 }
 
-.homepage-footer .visitor-totals {
-  color: #696969;
-}
-
 .visitor-map {
   display: block;
   width: min(100%, 300px);

@@ -32,8 +32,6 @@ const copy = {
     pending: "Details pending",
     pendingFigure: "Figure pending",
     visitorMap: "Visitor Map",
-    views: "Total Views",
-    visitors: "Unique Visitors",
     email: "Email",
     github: "GitHub",
     scholar: "Google Scholar",
@@ -82,8 +80,6 @@ const copy = {
     pending: "资料待补",
     pendingFigure: "配图待补",
     visitorMap: "访客地图",
-    views: "总访问次数",
-    visitors: "独立访客",
     email: "邮箱",
     github: "GitHub",
     scholar: "Google Scholar",
@@ -522,20 +518,14 @@ function renderFooter(name) {
   const footer = element("footer", "homepage-footer");
   footer.append(element("p", "", "© " + new Date().getFullYear() + " " + name));
   const visitors = profile.visitors;
-  if (profile.showPending || visitors?.mapImage || visitors?.views || visitors?.unique) {
-    const stats = element("p", "visitor-totals");
-    stats.append(copy.views + ": " + (visitors?.views || "—") + " | " +
-      copy.visitors + ": " + (visitors?.unique || "—"));
-    footer.append(stats);
-    if (visitors?.mapImage) {
-      const map = visitors.mapUrl ? link("", visitors.mapUrl, "visitor-map") : element("div", "visitor-map");
-      const image = element("img");
-      image.alt = copy.visitorMap;
-      image.src = visitors.mapImage;
-      image.loading = "lazy";
-      map.append(image);
-      footer.append(map);
-    }
+  if (visitors?.mapImage) {
+    const map = visitors.mapUrl ? link("", visitors.mapUrl, "visitor-map") : element("div", "visitor-map");
+    const image = element("img");
+    image.alt = copy.visitorMap;
+    image.src = visitors.mapImage;
+    image.loading = "lazy";
+    map.append(image);
+    footer.append(map);
   }
   block.append(rule, footer);
   return block;
